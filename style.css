@@ -1,0 +1,120 @@
+/* Mr Mini Mercado - estilos da página */
+
+/* ============ 1. VARIÁVEIS (paleta e medidas) ============ */
+:root {
+  --verde-escuro: #1f5a35;   /* fachada / títulos */
+  --verde-folha:  #3f8f3a;   /* botões e detalhes */
+  --verde-claro:  #eef6ea;   /* fundos suaves */
+  --dourado:      #e3a617;   /* destaque */
+  --dourado-claro:#fff3cf;
+  --texto:        #1d2a22;
+  --branco:       #ffffff;
+  --raio:         14px;
+  --fonte-titulo: "Fraunces", Georgia, serif;
+  --fonte-texto:  "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ============ 2. BASE (mobile-first) ============ */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--fonte-texto);
+  color: var(--texto);
+  background: var(--branco);
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+h1, h2, h3 { font-family: var(--fonte-titulo); line-height: 1.15; margin: 0; color: var(--verde-escuro); }
+p { margin: 0 0 1rem; max-width: 62ch; }
+a { color: inherit; }
+.wrap { width: min(100% - 2.5rem, 960px); margin-inline: auto; }
+section { padding: 3rem 0; }
+:focus-visible { outline: 3px solid var(--dourado); outline-offset: 3px; }
+
+/* ============ 3. BARRA DO TOPO + SELO ABERTO/FECHADO ============ */
+.topo { background: var(--verde-escuro); color: var(--branco); padding: .7rem 0; position: sticky; top: 0; z-index: 10; }
+.topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap; }
+.topo strong { font-family: var(--fonte-titulo); font-size: 1.1rem; }
+.selo {
+  display: inline-flex; align-items: center; gap: .4rem;
+  background: var(--branco); color: var(--texto);
+  font-weight: 700; font-size: .95rem;
+  padding: .35rem .85rem; border-radius: 999px;
+}
+.selo small { font-weight: 600; opacity: .7; }
+
+/* ============ 4. HERO ============ */
+.hero { background: var(--verde-claro); padding: 3.5rem 0 3rem; border-bottom: 6px solid var(--dourado); }
+.hero h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); font-weight: 800; max-width: 14ch; }
+.hero p { font-size: 1.2rem; margin-top: 1rem; }
+.aviso {
+  display: inline-block; background: var(--dourado-claro);
+  border-left: 4px solid var(--dourado);
+  padding: .5rem .9rem; border-radius: 0 8px 8px 0;
+  font-weight: 600; font-size: .98rem;
+}
+
+/* ============ 5. BOTÕES ============ */
+.acoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  padding: .8rem 1.3rem; border-radius: 999px;
+  font: 700 1rem var(--fonte-texto); text-decoration: none;
+  border: 2px solid var(--verde-folha); cursor: pointer;
+  background: var(--verde-folha); color: var(--branco);
+  transition: transform .15s ease, background .15s ease;
+}
+.btn:hover { background: var(--verde-escuro); border-color: var(--verde-escuro); transform: translateY(-2px); }
+.btn.claro { background: var(--branco); color: var(--verde-escuro); }
+.btn.claro:hover { background: var(--verde-claro); }
+.btn.discreto { background: transparent; color: var(--verde-escuro); border-color: #c5d9bd; padding: .5rem 1rem; font-size: .92rem; }
+
+/* ============ 6. SETORES ============ */
+.setores { display: grid; gap: 1.1rem; margin-top: 1.5rem; }
+.setor { padding: 1.3rem 1.4rem; border-radius: var(--raio); background: var(--verde-claro); border-left: 6px solid var(--verde-folha); }
+.setor .emoji { font-size: 2rem; display: block; margin-bottom: .3rem; }
+.setor h3 { font-size: 1.4rem; margin-bottom: .3rem; }
+.setor p { margin: 0; }
+/* O hortifruti ganha destaque dourado (avaliado pelos clientes) */
+.setor.destaque { background: var(--dourado-claro); border-left-color: var(--dourado); }
+.setor .tag {
+  display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 700;
+  background: var(--dourado); color: #3a2a00; padding: .15rem .7rem; border-radius: 999px;
+}
+
+/* ============ 7. INFORMAÇÕES (horário, pagamento, endereço) ============ */
+.info { background: var(--verde-escuro); color: var(--branco); }
+.info h2 { color: var(--branco); }
+.info-grid { display: grid; gap: 2rem; margin-top: 1.5rem; }
+.info h3 { color: var(--dourado); font-size: 1.2rem; margin-bottom: .6rem; }
+.info ul { list-style: none; margin: 0; padding: 0; }
+.info li { padding: .35rem 0; border-bottom: 1px solid rgba(255,255,255,.18); display: flex; justify-content: space-between; gap: 1rem; }
+.info address { font-style: normal; margin-bottom: 1rem; }
+.info .btn.discreto { color: var(--branco); border-color: rgba(255,255,255,.4); }
+.info .btn.discreto:hover { background: rgba(255,255,255,.12); }
+.hoje { color: var(--dourado); font-weight: 700; } /* linha do dia atual, marcada pelo JS */
+
+/* ============ 8. RODAPÉ (discreto) ============ */
+footer { background: #14391f; color: #b9cfbd; padding: 1.1rem 0; font-size: .85rem; text-align: center; }
+footer p { margin: 0 auto; max-width: none; }
+
+/* Aviso de "copiado!" */
+.toast {
+  position: fixed; left: 50%; bottom: 1.2rem; transform: translate(-50%, 150%);
+  background: var(--texto); color: var(--branco); padding: .7rem 1.2rem; border-radius: 999px;
+  font-weight: 600; transition: transform .25s ease; z-index: 20;
+}
+.toast.mostrar { transform: translate(-50%, 0); }
+
+/* ============ 9. TELAS MAIORES ============ */
+@media (min-width: 720px) {
+  .setores { grid-template-columns: repeat(3, 1fr); }
+  .info-grid { grid-template-columns: repeat(3, 1fr); }
+  section { padding: 4rem 0; }
+}
+
+/* Respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr Mini Mercado | Padaria, Hortifruti e Mercearia em Bento Ribeiro</title>
+<meta name="description" content="Mr Mini Mercado, em Bento Ribeiro (RJ): padaria, hortifruti fresquinho e mercearia. Veja horários, endereço e formas de pagamento.">
+<meta name="theme-color" content="#1f5a35">
+<!-- Favicon em emoji, sem precisar de arquivo extra -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥬</text></svg>">
+
+<!-- Fontes do Google (opcional: se não carregarem, entram as fontes de reserva) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ============ TOPO: nome + selo dinâmico ============ -->
+<header class="topo">
+  <div class="wrap">
+    <strong>Mr Mini Mercado</strong>
+    <!-- O JavaScript no final da página preenche este selo -->
+    <span class="selo" id="selo" role="status" aria-live="polite">Verificando horário…</span>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>O mercadinho do seu bairro, em Bento Ribeiro.</h1>
+      <p>Pão quentinho, frutas e verduras frescas e tudo o que você precisa no dia a dia, pertinho de casa.</p>
+      <!-- Aviso importante: o atendimento é só presencial -->
+      <span class="aviso">Atendimento presencial e retirada no balcão. Não fazemos entregas.</span>
+
+      <div class="acoes">
+        <!-- Abre a rota no Google Maps (celular abre o app) -->
+        <a class="btn" id="btn-rota" href="#" target="_blank" rel="noopener">📍 Como chegar</a>
+        <!-- WhatsApp: troque o número e a mensagem na seção CONFIGURAÇÕES do script -->
+        <a class="btn claro" id="btn-whats" href="#" target="_blank" rel="noopener">💬 Falar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SETORES ============ -->
+  <section id="setores">
+    <div class="wrap">
+      <h2>O que você encontra aqui</h2>
+      <div class="setores">
+
+        <article class="setor">
+          <span class="emoji" aria-hidden="true">🥖</span>
+          <h3>Padaria</h3>
+          <p>Pão francês quentinho, bolos e frios para o café da manhã e o lanche da tarde.</p>
+        </article>
+
+        <article class="setor destaque">
+          <span class="emoji" aria-hidden="true">🥬</span>
+          <h3>Hortifruti</h3>
+          <p>Frutas, verduras e legumes frescos, selecionados todos os dias.</p>
+          <span class="tag">Destaque nas avaliações dos clientes</span>
+        </article>
+
+        <article class="setor">
+          <span class="emoji" aria-hidden="true">🛒</span>
+          <h3>Mercearia</h3>
+          <p>Itens essenciais do dia a dia, bebidas, laticínios e produtos de limpeza.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HORÁRIOS, PAGAMENTO E ENDEREÇO ============ -->
+  <section class="info" id="informacoes">
+    <div class="wrap">
+      <h2>Venha nos visitar</h2>
+      <div class="info-grid">
+
+        <div>
+          <h3>Horário de funcionamento</h3>
+          <ul id="lista-horarios">
+            <li data-dias="1,2,3,4,5,6"><span>Segunda a sábado</span> <span>08h às 20h</span></li>
+            <li data-dias="0"><span>Domingo</span> <span>08h às 14h</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Formas de pagamento</h3>
+          <ul>
+            <li><span>Cartão de crédito e débito</span></li>
+            <li><span>Pagamento por aproximação (NFC)</span></li>
+            <li><span>Pix e dinheiro</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Endereço</h3>
+          <address id="endereco">
+            Rua Divisória (próximo à Rua Prefeito Bento Ribeiro)<br>
+            Bento Ribeiro, Rio de Janeiro - RJ<br>
+            CEP 21331-250
+          </address>
+          <div class="acoes" style="margin-top:0">
+            <button class="btn discreto" id="btn-copiar" type="button">📋 Copiar endereço</button>
+            <button class="btn discreto" id="btn-compartilhar" type="button">🔗 Compartilhar com vizinhos</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer>
+  <div class="wrap">
+    <p>Mr Mini Mercado · Vitrine digital desenvolvida como projeto de extensão universitária (ADS).</p>
+  </div>
+</footer>
+
+<!-- Aviso rápido (aparece ao copiar ou compartilhar) -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
