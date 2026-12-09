@@ -3,7 +3,7 @@
    ========================================================== */
 const CONFIG = {
   // Número com código do país + DDD, só dígitos. Troque pelo número real do mercado.
-  whatsappNumero: "5521991464735",
+  whatsappNumero: "5521991941492",
   whatsappMensagem: "Olá! Vim pelo site do Mr Mini Mercado e gostaria de uma informação.",
 
   endereco: "Rua Divisória, Bento Ribeiro, Rio de Janeiro - RJ, 21331-250",

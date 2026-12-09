@@ -14,6 +14,32 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
+<!-- Dados estruturados: ajudam o Google a entender o negócio.
+     Quando houver telefone real, acrescente "telephone": "+55 21 9XXXX-XXXX" -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GroceryStore",
+  "name": "Mr Mini Mercado",
+  "description": "Padaria, hortifruti e mercearia em Bento Ribeiro, Rio de Janeiro.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Divisória",
+    "addressLocality": "Rio de Janeiro",
+    "addressRegion": "RJ",
+    "postalCode": "21331-250",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "08:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday", "opens": "08:00", "closes": "14:00" }
+  ],
+  "paymentAccepted": "Cartão de crédito, cartão de débito, aproximação (NFC), Pix, dinheiro"
+}
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 
@@ -35,8 +61,8 @@
     <div class="wrap">
       <h1>O mercadinho do seu bairro, em Bento Ribeiro.</h1>
       <p>Pão quentinho, frutas e verduras frescas e tudo o que você precisa no dia a dia, pertinho de casa.</p>
-      <!-- Aviso importante: o atendimento é só presencial -->
-      <span class="aviso">Atendimento presencial e retirada no balcão. Não fazemos entregas.</span>
+      <!-- Aviso sobre o tipo de atendimento (balcão e entregas) -->
+      <span class="aviso">Atendimento no balcão e entregas.</span>
 
       <div class="acoes">
         <!-- Abre a rota no Google Maps (celular abre o app) -->
@@ -102,7 +128,7 @@
         <div>
           <h3>Endereço</h3>
           <address id="endereco">
-            Rua Divisória (próximo à Rua Prefeito Bento Ribeiro)<br>
+            Rua Divisória<br>
             Bento Ribeiro, Rio de Janeiro - RJ<br>
             CEP 21331-250
           </address>
@@ -113,9 +139,15 @@
         </div>
 
       </div>
+
+      <!-- Mapa do Google (sem chave de API). Troque o endereço em "q=" se necessário -->
+      <div class="mapa">
+        <iframe title="Mapa com a localização do Mr Mini Mercado" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Rua+Divis%C3%B3ria,+Bento+Ribeiro,+Rio+de+Janeiro+-+RJ,+21331-250&amp;output=embed"></iframe>
+      </div>
     </div>
   </section>
-
 
 </main>
 
