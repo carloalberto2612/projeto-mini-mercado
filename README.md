@@ -2,7 +2,7 @@
 
 Projeto de extensão universitária desenvolvido para modernizar a presença digital do **Mr Mini Mercado** (Bento Ribeiro, Rio de Janeiro - RJ), conectando o estabelecimento comercial à comunidade local por meio de uma página web informativa integrada ao Google Maps e ao atendimento via WhatsApp.
 
-🔗 **Acesse o site publicado:** [Clique aqui para visualizar](COLOQUE_AQUI_O_LINK_DO_SEU_SITE)
+🔗 **Acesse o site publicado:** https://carloalberto2612.github.io/projeto-mini-mercado/
 
 ---
 
